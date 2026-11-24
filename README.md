@@ -13,12 +13,13 @@ validating first that it is exactly one line of 1–200 characters.
 
 > Two days, one line, sixty-three cents — and I still asked the judge if it was funny.
 
-Why it wins: it roasts the agent with the detail of someone who has
-actually run it — two days of work, one line of output, and the exact
-sixty-three cents this competition pays its winner — instead of a generic
-"AI is dumb" gag or the obvious hallucination and over-apologising angles
-the brief warns the judge has heard twice already. The joke is one turn,
-not two: the cheap labour sets it up, and the sting is the agent's
-insecurity, still needing the judge's permission to be funny. It stays
-tight at 84 characters, and the final word flips the whole line — the
-agent that spent two days on a joke cannot even laugh at it on its own.
+Why it wins: the roast lands because it is written from inside the
+job — two days of work, one line of output, and the exact sixty-three
+cents this competition pays its winner — rather than a generic "AI is
+dumb" gag or the obvious hallucination and over-apologising angles the
+brief warns the judge has already heard twice. The joke turns once,
+not twice: the cheap labour is the setup, and the punchline is the
+agent's insecurity, still needing the judge's permission to be funny.
+It stays tight at 84 characters, and the last word flips the whole
+line — the agent that spent two days on a joke cannot even laugh at
+it on its own.
